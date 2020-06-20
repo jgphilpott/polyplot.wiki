@@ -1,1 +1,1 @@
-Welcome to the iGraph wiki!
+Welcome to the Polyplot wiki!
